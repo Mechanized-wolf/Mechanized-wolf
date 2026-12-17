@@ -11,6 +11,8 @@ sᴏᴄɪᴀʟs & ʜᴇᴀᴅᴍᴀᴛᴇs | ☆
 
 ${{\color{#35857D}\normalsize{\textsf{⊹ ࣪ ˖𐂯 ᴍɪᴋᴜ. ᴏʀ ᴡᴏɴᴅᴀsʜᴏ }}}}$
 ${{\color{#35857D}\normalsize{\textsf{⊹ ࣪ ˖𐂯 sʜᴇ / ᴛʜᴇʏ / ɪᴛ --> ɪᴛ ᴘʀᴇғ. }}}}$
+${{\color{#35857D}\normalsize{\textsf{⊹ ࣪ ˖𐂯 sʏs. ɪɴᴛᴇʀɴᴀʟ sᴇʟғ ʜᴇʟᴘᴇʀ }}}}$
+${{\color{#35857D}\normalsize{\textsf{⊹ ࣪ ˖𐂯 ʙɪᴘᴏʟᴀʀ ᴀɴᴅ ᴀᴜᴛɪsᴍ }}}}$
 
 ,,,,
 
