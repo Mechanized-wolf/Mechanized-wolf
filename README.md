@@ -9,3 +9,9 @@ sᴏᴄɪᴀʟs & ʜᴇᴀᴅᴍᴀᴛᴇs | ☆
 [ғᴜɴᴋʙᴇᴀᴛ](https://github.com/DoctorFunkbeat) | [ʟᴇᴀᴅɪᴀ](https://github.com/Leadprincess)
 
 
+${{\color{#35857D}\normalsize{\textsf{⊹ ࣪ ˖𐂯 ᴍɪᴋᴜ. ᴏʀ ᴡᴏɴᴅᴀsʜᴏ }}}}$
+${{\color{#35857D}\normalsize{\textsf{⊹ ࣪ ˖𐂯 sʜᴇ / ᴛʜᴇʏ / ɪᴛ --> ɪᴛ ᴘʀᴇғ. }}}}$
+
+,,,,
+
+![GIF image](https://github.com/user-attachments/assets/07d15c3c-b390-43a5-bdbd-9b9dfd7e4990)
